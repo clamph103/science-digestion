@@ -5,7 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: 'http://clamph103/science-digestion/', // <-- 여기에 추가해 주세요!
+    base: './', // <-- 여기에 추가해 주세요!
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
