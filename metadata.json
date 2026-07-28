@@ -1,0 +1,6 @@
+{
+  "name": "인터랙티브 소화 과정 학습 웹앱",
+  "description": "중학교 2학년 과학 '사람의 소화' 단원을 위한 인터랙티브 소화기관 탐색, 효소 분해 시뮬레이션, AI 소화계 닥터 챗봇, 소화 게임 및 미니 퀴즈 웹 애플리케이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
